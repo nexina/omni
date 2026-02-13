@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omni: All solution in one app</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <nav id="nav-header">
+        <div id="nav-header-logo">
+            <img id="nav-header-nexina-logo" src="images/nexina_white.png">
+            <img id="nav-header-slash" src="images/slash.svg">
+            <img id="nav-header-omni-text-logo" src="images/omni-text-white.png">
+
+        </div>
+        <ul class="horizontal-menu" id="nav-horizontal-menu">
+            <li class="clickable"><a href="#feedback-page">Feedback</a></li>
+            <li class="clickable"><a href="terms-and-policy.html">Terms and policy</a></li>
+            <li class="clickable"><a href="privacy-policy.html">Privacy policy</a></li>
+        </ul>
+    </nav>
+    <div id="container-body">
+        <div class="section" id="start-page">
+            <img id="omni-text-logo" src="images/omni-text-white.png">
+            <div class="line-by-line" id="punchline">
+                <h2>Better everyday apps.</h2>
+                <h2>Every platform.</h2>
+                <h2>Everyone.</h2>
+            </div>
+            <a href="#download-page" class="outline-button">
+                <p>Download</p>
+            </a>
+            <img id="dropdown" src="images/dropdown.svg"/>
+        </div>
+        <div class="section" id="philosophy-page">
+            <h2 id="title">Omni Philosophy</h2>
+           <div id="philosophy-intro">
+                <p>
+                    Omni is more than just another free utility project.
+                    <br>It is designed to close the availability, accessibility, and usability gaps commonly found in everyday software.
+                    <br>Our applications are built to be lightweight and efficient, running smoothly across a wide range of devices without compromising essential functionality or user experience.
+                    <br>Every Omni app is completely free, thoughtfully designed to remain simple, dependable, and universally accessible.
+                </p>
+
+            </div>
+
+
+            <div class="philosophy-grid">
+                <div class="philosophy-card">
+                    <img src="images/cross-platform.png" alt="Cross Platform">
+                    <h3>Cross-Platform by Default</h3>
+                    <p>Omni apps work consistently across platforms, without feature gaps.</p>
+                </div>
+
+                <div class="philosophy-card">
+                    <img src="images/better-apps.png" alt="Better Apps">
+                    <h3>Common Apps, Done Better</h3>
+                    <p>Improving everyday tools instead of reinventing them.</p>
+                </div>
+
+                <div class="philosophy-card">
+                    <img src="images/simplicity.png" alt="Simplicity">
+                    <h3>Simplicity Over Bloat</h3>
+                    <p>Focused features, clean design, and predictable behavior.</p>
+                </div>
+
+                <div class="philosophy-card">
+                    <img src="images/privacy.png" alt="Privacy">
+                    <h3>User Control & Privacy</h3>
+                    <p>No forced accounts, transparent permissions, and local-first design.</p>
+                </div>
+
+                <div class="philosophy-card">
+                    <img src="images/no-paywall.png" alt="No Paywalls">
+                    <h3>No Paywalls on any Features</h3>
+                    <p>All functionality stays accessible to everyone.</p>
+                </div>
+
+                <div class="philosophy-card">
+                    <img src="images/open-source.png" alt="Open Source">
+                    <h3>Open by Intention</h3>
+                    <p>Built with an open mindset, with plans to become open source as the project matures.</p>
+                </div>
+            </div>
+
+            <div id="check-app-indicator">
+                <p>Our apps</p>
+                <img id="dropdown" src="images/dropdown.svg"/>
+            </div>
+        </div>
+        
+        <div class="section app-page" id="notes-page">
+            <div class="preview-info">
+            <h1>Omni Notes</h1>
+                <p>
+                    Omni Notes replaces dozens of file viewers with one simple app.
+                    Preview almost any file instantly, no format-specific software needed.
+                    Faster access, less clutter, better control.
+                </p>
+
+                <ul id="features-list">
+                    <label>Key Features:</label>
+                    <li>Three focused modules – Notes, Tasks, and Reminders in separate clean windows</li>
+                    <li>Write notes with own presonalized formatting</li>
+                    <li>Create and manage multiple tasks with completion tracking</li>
+                    <li>Set simple reminders with system notifications</li>
+                    <li>All data stored locally on your device, No accounts, no cloud dependency, no tracking</li>
+                    <li>Import, Export and restore data using a simple JSON backup file</li>
+                </ul>
+
+                <div id="supported-platforms">
+                    <label>Supported Platforms:</label>
+                    <img id="dropdown" src="images/windows-icon.png"/>
+                    <img id="dropdown" src="images/android-icon.png"/>
+                    <img id="dropdown" src="images/linux-icon.svg"/>
+                    <!-- <img id="dropdown" src="images/apple-icon.png"/>
+                    <img id="dropdown" src="images/mac-icon.png"/> -->
+                </div>
+
+                <div id="download-options">
+                    <label>Download Now: </label>
+                    <a href="" class="outline-button">
+                        <img src="images/microsoft-store-icon.svg"/>
+                        Microsoft Store
+                    </a>
+                    <!-- <a href="" class="outline-button">
+                        <img src="images/app-store-icon.svg"/>
+                        App Store
+                    </a> -->
+                    <a href="" class="outline-button">
+                        <img src="images/google-play-store-icon.svg"/>
+                        Play Store
+                    </a>
+                    <a href="" class="outline-button">
+                        <img src="images/snap-store-icon.png"/>
+                        Snap Store
+                    </a>
+                    <a href="#download-page" class="outline-button">
+                        <img src="images/dropdown.svg"/>
+                        Other Options</a>
+                </div>
+            </div>
+
+            <div class="preview-canvas">
+                <canvas class="three-canvas"></canvas>
+            </div>
+        </div>
+
+        <div class="section app-page" id="preview-page">
+            <!-- Left info -->
+            <div class="preview-info">
+                <h1>Omni Preview</h1>
+                <p>
+                    Omni Preview replaces dozens of file viewers with one simple app.
+                    Preview almost any file instantly, no format-specific software needed.
+                    Faster access, less clutter, better control.
+                </p>
+
+                <ul id="features-list">
+                    <label>Key Features:</label>
+                    <li>Uses built-in image, video, audio, text, document and archieve viewers</li>
+                    <li>Supports popular formats including TXT, PDF, MP4, MKV, AVI, MOV, WebM, JPG, PNG, WebP, SVG, GIF, BMP, MP3, WAV, FLAC, AAC, ZIP, 7z and more</li>
+                    <li>Open files directly from your system file explorer</li>
+                    <li>Files stay local. No forced accounts, no tracking, no background syncing</li>
+                </ul>
+
+                <div id="supported-platforms">
+                    <label>Supported Platforms:</label>
+                    <img id="dropdown" src="images/windows-icon.png"/>
+                    <img id="dropdown" src="images/android-icon.png"/>
+                    <img id="dropdown" src="images/linux-icon.svg"/>
+                    <!-- <img id="dropdown" src="images/apple-icon.png"/>
+                    <img id="dropdown" src="images/mac-icon.png"/> -->
+                </div>
+
+                <div id="download-options">
+                    <label>Download Now: </label>
+                    <a href="" class="outline-button">
+                        <img src="images/microsoft-store-icon.svg"/>
+                        Microsoft Store
+                    </a>
+                    <!-- <a href="" class="outline-button">
+                        <img src="images/app-store-icon.svg"/>
+                        App Store
+                    </a> -->
+                    <a href="" class="outline-button">
+                        <img src="images/google-play-store-icon.svg"/>
+                        Play Store
+                    </a>
+                    <a href="" class="outline-button">
+                        <img src="images/snap-store-icon.png"/>
+                        Snap Store
+                    </a>
+                    <a href="#download-page" class="outline-button">
+                        <img src="images/dropdown.svg"/>
+                        Other Options</a>
+                </div>
+            </div>
+
+            <div class="preview-canvas">
+                <canvas class="three-canvas"></canvas>
+            </div>
+        </div>
+
+        <div class="section" id="download-page">
+            <div id="download-info">    
+                <h2>Download</h2>
+                <p>Download Omni apps for your favorite platforms without other stores.</p>
+            </div>
+            <div id="apps-grid">
+                <div class="app-card">
+                    <img src="images/notes/notes_icon.svg" alt="Omni Notes">
+                    <h3>Omni Notes</h3>
+                    <p>Take and organize notes with ease, no matter where you are.</p>
+                    <div class="download-with-bit">
+                        Download EXE
+                        <a href="" class="outline-button">
+                            (64 bit)
+                        </a>
+                        <!-- <a href="" class="outline-button">
+                            (32 bit)
+                        </a> -->
+                    </div>
+                    <!-- <div class="download-with-bit">
+                        Download DMG
+                        <a href="" class="outline-button">
+                            (64 bit)
+                        </a>
+                        <a href="" class="outline-button">
+                            (32 bit)
+                        </a>
+                    </div> -->
+                    <div class="download-with-bit">
+                        Download APK
+                        <a href="" class="outline-button">
+                            (Arm64)
+                        </a>
+                    </div>
+                    <div class="download-with-bit">
+                        Download DEB
+                        <a href="" class="outline-button">
+                            (64 bit)
+                        </a>
+                        <!-- <a href="" class="outline-button">
+                            (32 bit)
+                        </a> -->
+                    </div>
+                </div>
+                <div class="app-card">
+                    <img src="images/preview/preview_icon.png" alt="Omni Preview">
+                    <h3>Omni Preview</h3>
+                    <p>Preview almost any file instantly, no format-specific software needed.</p>
+                    <div class="download-with-bit">
+                        Download EXE
+                        <a href="https://drive.google.com/file/d/1-I3iuZ7zkhwUpIynH6NeqykjJUi5IgXD/view?usp=drive_link" class="outline-button">
+                                (64 bit)
+                        </a>
+                        <!-- <a href="" class="outline-button">
+                            (32 bit)
+                        </a> -->
+                    </div>
+                    <!-- <div class="download-with-bit">
+                        Download DMG
+                        <a href="" class="outline-button">
+                            (64 bit)
+                        </a>
+                        <a href="" class="outline-button">
+                            (32 bit)
+                        </a>
+                    </div> -->
+                    <div class="download-with-bit">
+                        Download APK
+                        <a href="https://drive.google.com/file/d/1dZm0lpAEZYylBYsYVtU-a9q_lAfR6hvb/view?usp=drive_link" class="outline-button">
+                            (Arm64)
+                        </a>
+                    </div>
+                    <div class="download-with-bit">
+                        Download DEB
+                        <a href="" class="outline-button">
+                            (64 bit)
+                        </a>
+                        <!-- <a href="" class="outline-button">
+                            (32 bit)
+                        </a> -->
+                    </div>
+                </div>
+            </div>
+        </div> 
+
+        <div class="section" id="feedback-page">
+            <div id="feedback-page-left">
+                <div id="notice">
+                    <h2>Notices</h2>
+                    <hr>
+                    <div id="notice-content"> 
+                        <h3>We are in early stages of development</h3> 
+                        <p>Our roadmap is still evolving, and we are actively seeking user feedback to help shape the direction of our apps. We are prioritizing core features and cross-platform compatibility first, and will continue to expand functionality based on user needs and demand.</p>
+                    </div>
+                </div>
+                <div id="social-media">
+                    <h2>Follow us on social media for updates</h2>
+                    <div id="social-media-icons">
+                        <img src="images/twitter.png" alt="Twitter"> 
+                        <img src="images/facebook.png" alt="Facebook"> 
+                        <img src="images/youtube.png" alt="YouTube"> 
+                        <img src="images/linkedin.png" alt="LinkedIn"> 
+                    </div>
+                </div>
+                <div id="policy">
+                    <ul>
+                        <li><a href="terms-and-policy.html">Terms and policy</a></li> 
+                        <li><a href="privacy-policy.html">Privacy policy</a></li>
+                    </ul>
+                </div>
+                <div id="nexina-product">
+                    <h3>A Product of NEXINA</h3>
+                    <p>Copyright@2026-∞</p>
+                </div>
+            </div>
+            <div id="feedback-page-right">
+                <div id="feedback-info">
+                    <form>
+                        <h2>Feedback</h2>
+                        <p>We would love to hear your thoughts, suggestions, and feedback on our apps. Your input helps us improve and create better experiences for everyone.</p> 
+                        <label for="name">Name:</label> 
+                        <input type="text" id="name" name="name" placeholder="Your name"> 
+                        <label for="email">Email:</label> <input type="email" id="email" name="email" placeholder="Your email"> 
+                        <label for="message">Message:</label> 
+                        <textarea id="message" name="message" placeholder="Your feedback"></textarea> 
+                        <button type="submit">Submit</button>
+                    </form>
+                    
+                </div>
+            </div>
+        </div>
+    </div> 
+    <nav id="nav-apps">
+        <ul class="horizontal-menu" id="nav-horizontal-menu">
+            <li class="clickable"><a href="#notes-page">Notes</a></li>
+            <li class="clickable"><a href="#preview-page">Preview</a></li>
+        </ul>
+    </nav> 
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <script src="script/index-script.js"></script>
+    <script src="script/three-js-script.js"></script>
+    
+</body>
+</html>
